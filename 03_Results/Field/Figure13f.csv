@@ -1,0 +1,7 @@
+method,area,stations,wrms,valid
+conventional,interior,855,0.9978690742208599,True
+conventional,margin,576,0.9211842291356516,True
+conventional,all,1431,0.9677332005977762,True
+cmg-triquadric,interior,855,0.9745898649664748,True
+cmg-triquadric,margin,576,0.9101991942369266,True
+cmg-triquadric,all,1431,0.9491970063759968,True

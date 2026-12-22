@@ -1,0 +1,4 @@
+# Preserve byte checksums for source and data files on every platform.
+* -text
+*.sh text eol=lf
+*.mat binary

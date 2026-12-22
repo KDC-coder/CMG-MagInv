@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the accompanying code or numerical results."
+title: "CMG-MagInv: Cascadic Multigrid Magnetic Inversion with L1 and Total Variation Regularization"
+type: software
+license: MIT
+authors:
+  - family-names: Kong
+    given-names: Decheng
+    affiliation: Central South University
+  - family-names: Li
+    given-names: Ruiting
+    affiliation: Central South University
+  - family-names: Pan
+    given-names: Kejia
+    affiliation: Central South University
+  - family-names: Zhang
+    given-names: Nuozhe
+    affiliation: Central South University
+abstract: "Fortran magnetic inversion solver and supporting scripts for parameter screening, three-grid comparisons and figure reproduction."
+keywords:
+  - magnetic inversion
+  - cascadic multigrid
+  - total variation
+  - ADMM
+  - geophysics
+
